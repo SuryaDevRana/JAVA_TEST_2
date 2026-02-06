@@ -1,0 +1,31 @@
+package com.test2;
+
+import java.util.Scanner;
+
+public class String_question {
+
+
+        public static void manipulateString(int n, String str) {
+            String result = "";
+
+            for (int i = 0; i < n; i++) {
+                result = result + str;
+            }
+
+            result = result.toUpperCase();
+
+            System.out.println(result);
+            System.out.println("Length: " + result.length());
+        }
+
+        public static void main(String[] args) {
+            Scanner sc = new Scanner(System.in);
+
+            int n = sc.nextInt();
+            String str = sc.next();
+
+            manipulateString(n, str);
+        }
+    }
+
+
